@@ -98,7 +98,6 @@
         $(document).ready(function () {
             $('#employeeTable').DataTable();
 
-            // Disable Department & Designation when Role is Admin
             $('#EmployeeRole').on('change', function () {
                 if ($(this).val() === 'Admin') {
                     $('#DepartmentId').val('').prop('disabled', true).prop('required', false);
@@ -112,7 +111,6 @@
     </script>
 }
 
-<!-- Add Employee Modal -->
 <div class="modal fade" id="addEmployeeModal" tabindex="-1" aria-labelledby="addEmployeeModalLabel" aria-hidden="true">
     <div class="modal-dialog">
         <div class="modal-content">
